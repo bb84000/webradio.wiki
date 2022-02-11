@@ -1,1 +1,25 @@
-Test
+# Tuner radio Web
+[To English Home page](https://github.com/bb84000/webradio/wiki/Home)
+
+**Tuner radio Web** permet de lire et d'enregistrer les flux radio sur le Web à partir de leur adresse (url)..
+
+![Tuner radio Web](https://github.com/bb84000/webradio/raw/main/help/images/webradio.jpg)
+
+### INSTALLATION
+[Télécharger l'archive](https://github.com/bb84000/webradio/raw/main/webradio.zip), exécuter InstallWebradio.exe, puis suivre les instructions du programme d'installation. 
+
+### UTILISATION
+A la première utilisation, la radio nationale française France Inter est installée. Vous pouvez ajouter, modifier ou supprimer des radios dans la configuration de la liste des radios. Pour présélectionner une radio, cliquez sur un des boutons de présélection.<br>
+Dans des conditions normales, le Tuner radio Web peut être minimisé dans la zone de notification. Dans ce cas, il ne peut être fermé que par un clic doit sur son icône et le menu Quitte, ou dans sa fenêtre principale avec un clic sur le bouton Quitte.
+
+### DESINSTALLATION
+Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme. 
+
+### NOTICE
+Le logiciel **Tuner radio Web**  peut être utilisé librement..<br>
+Use the program at your own risks. <br>
+
+Le programme utilise les bibliothèques BASS de Un4seen (www.un4Seen.com). <br>
+Sources (Windows and Linux) disponibles sur [GitHub](https://github.com/bb84000/webradio)
+
+
