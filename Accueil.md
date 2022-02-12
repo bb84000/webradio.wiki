@@ -17,7 +17,7 @@ Utiliser le système de gestion de programmes du panneau de configuration pour d
 
 ### NOTICE
 Le logiciel **Tuner radio Web**  peut être utilisé librement..<br>
-Use the program at your own risks. <br>
+L'utilisation du programme est à vos risques et périls. <br>
 
 Le programme utilise les bibliothèques BASS de Un4seen (www.un4Seen.com). <br>
 Sources (Windows and Linux) disponibles sur [GitHub](https://github.com/bb84000/webradio)
