@@ -20,6 +20,7 @@ Le logiciel **Tuner radio Web**  peut être utilisé librement..<br>
 L'utilisation du programme est à vos risques et périls. <br>
 
 Le programme utilise les bibliothèques BASS de Un4seen (www.un4Seen.com). <br>
+La recherche de radios est effectuée dans la base de données communautaire Radio-browser (http://radio-browser.info)<br>
 Sources (Windows and Linux) disponibles sur [GitHub](https://github.com/bb84000/webradio)
 
 
