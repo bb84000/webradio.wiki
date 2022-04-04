@@ -26,6 +26,7 @@ Use control panel's program management system to uninstall the program.
 Use the program at your own risks. <br>
 
 The program uses Un4seen BASS libraries (www.un4Seen.com).<br>
+Search radios is done in Radio-browser community database (http://radio-browser.info)<br>
 Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/webradio)
 
 
