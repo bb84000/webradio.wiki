@@ -6,7 +6,9 @@
 ![Web radio Tuner](https://github.com/bb84000/webradio/raw/main/help/images/webradio.jpg)
 
 ### INSTALLATION
-[Download archive](https://github.com/bb84000/webradio/raw/main/webradio.zip), extract and run InstallWebradio.exe, then follow instructions of the setup program.
+[Download archive](https://github.com/bb84000/webradio/raw/main/webradio.zip).
+After the download, unlock the zip file (rigth click on the file in **File Explorer**, 
+in the menu, left click on "**Properties**", check the "**Unlock**" case and click the "**OK**" button. Extract and run **InstallWebradio.exe**, then follow instructions of the setup program.
 
 ### USAGE
 On the first use, the french radio  France Inter is installed. You can  search and add radios in the
