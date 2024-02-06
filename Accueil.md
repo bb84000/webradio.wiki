@@ -7,7 +7,9 @@
 ![Tuner radio Web](https://github.com/bb84000/webradio/raw/main/help/images/webradio.jpg)
 
 ### INSTALLATION
-[Télécharger l'archive](https://github.com/bb84000/webradio/raw/main/webradio.zip), exécuter InstallWebradio.exe, puis suivre les instructions du programme d'installation. 
+[Télécharger l'archive](https://github.com/bb84000/webradio/raw/main/webradio.zip).
+Après le téléchargement, débloquer le fichier zip (Clic droit sur le fichier dans l'**Explorateur de fichiers**, 
+dans le menu, clic gauche sur "**Propriétés**", cocher la case "**Débloquer**" puis cliquez sur le bouton "**OK**". Exécuter **InstallWebradio.exe**, puis suivre les instructions du programme d'installation. 
 
 ### UTILISATION
 A la première utilisation, la radio nationale française France Inter est installée. Vous pouvez chercher et ajouter des radios dans le dialogue de recherche de radios, modifier ou supprimer des radios dans la liste des radios.<br>
